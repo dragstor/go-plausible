@@ -38,7 +38,7 @@
 
 ## Features
 
-- One endpoint, many shapes: **Aggregate**, **Timeseries**, **Breakdown**, and a small **Realtime** helper—all via `POST /api/v2/query`.
+- One endpoint, many shapes: **Aggregate**, **Timeseries**, **Breakdown**, and a small **Realtime** helper-all via `POST /api/v2/query`.
 - Typed request/response models with helpers (`MetricInt`, `MetricFloat`, `MetricRevenue`).
 - Query builders: `NewAggregate`, `NewTimeseries`, `NewBreakdown`.
 - Options: `WithFilters`, `WithOrder`, `WithTimeLabels`, `WithImports`, `WithTotalRows`, `WithPagination`, `WithDimensions`.
@@ -226,12 +226,23 @@ All examples finished.
 
 ## Contact & projects
 
-- Bluesky: https://bsky.app/profile/brka.io
-- X (Twitter): https://x.com/IT_mafija
+**Maintainer**  
+Nikola Stojković
 
-If you’re into uptime & incident comms, check out **HostedStatus.page** — a simple, subscription-based SaaS for uptime monitoring, incident management, and public, branded status pages. Perfect for keeping users in the loop without the overhead.
+🦋 Bluesky: https://bsky.app/profile/brka.io · ✖️ X: https://x.com/IT_mafija
 
-👉 https://hostedstatus.page
+*Not affiliated with Plausible.*
+
+I also build **HostedStatus.page** — uptime monitoring, incident management, and public status pages: https://hostedstatus.page
+
+### Open-source
+
+- 🐙 **gocaptcha** — Invisible + behavioral CAPTCHA for Go `net/http` apps.  
+  GitHub: https://github.com/dragstor/gocaptcha
+- 🐙 **ginsitemap** — A simple `sitemap.xml` middleware for `gin-gonic`.  
+  GitHub: https://github.com/dragstor/ginsitemap
+- 🎩📸 **shottr-alfred-workflow** — Alfred workflow for the Shottr screenshot & annotation app on macOS.  
+  GitHub: https://github.com/dragstor/shottr-alfred-workflow · Shottr: https://shottr.cc · Alfred: https://www.alfredapp.com
 
 ---
 
@@ -239,16 +250,16 @@ If you’re into uptime & incident comms, check out **HostedStatus.page** — a 
 
 This library is intentionally small and zero-dependency, so it fits into many developer workflows. Common use cases include:
 
-- Embedded site dashboards — fetch aggregates or timeseries and render them in a web dashboard. For example, you can back an "Open Startup" page using `NewAggregate` or `NewTimeseries` to drive widgets that show visitors, pageviews, etc.
-- Integrating with Go web frameworks — call the client from HTTP handlers in frameworks like Gin (https://github.com/gin-gonic/gin), Chi (https://github.com/go-chi/chi), or Echo (https://github.com/labstack/echo) to expose metrics on pages or APIs.
-- Background jobs and cron tasks — use the client from scheduled workers to fetch stats, persist snapshots, or send alerts when thresholds are crossed.
-- Command-line tools and scripts — build small CLI utilities that query Plausible.io and print reports (CSV/JSON) or feed other tools.
-- Serverless functions and workers — the zero-dependency design keeps binary size small for serverless deployments (AWS Lambda, Cloud Run, etc.).
-- Testing and CI — because the test suite uses `httptest.Server`, it's straightforward to mock responses in unit tests or CI pipelines.
+- **Embedded site dashboards** - fetch aggregates or timeseries and render them in a web dashboard. For example, you can back an "Open Startup" page using `NewAggregate` or `NewTimeseries` to drive widgets that show visitors, pageviews, etc.
+- **Integrating with Go web frameworks** - call the client from HTTP handlers in frameworks like Gin (https://github.com/gin-gonic/gin), Chi (https://github.com/go-chi/chi), or Echo (https://github.com/labstack/echo) to expose metrics on pages or APIs.
+- **Background jobs and cron tasks** - use the client from scheduled workers to fetch stats, persist snapshots, or send alerts when thresholds are crossed.
+- **Command-line tools and scripts** - build small CLI utilities that query Plausible.io and print reports (CSV/JSON) or feed other tools.
+- **Serverless functions and workers** - the zero-dependency design keeps binary size small for serverless deployments (AWS Lambda, Cloud Run, etc.).
+- **Testing and CI** - because the test suite uses `httptest.Server`, it's straightforward to mock responses in unit tests or CI pipelines.
 
 Because this client focuses on the Stats API v2 `POST /api/v2/query` endpoint, it works well for dashboards, automation, and embedded site displays where typed, reproducible query results are required.
 
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT - see [LICENSE](LICENSE).
